@@ -15,3 +15,5 @@ dotnet run --project Tests -c Release
 dotnet run --project Desktop -c Release
 
 Тесты запускаются как консольный проект, код выхода 0 означает успех. Внешних зависимостей NuGet нет. Основной стек — C#, .NET 8 и Windows Forms.
+
+![Скриншот формы](screenshots/preview.png)
